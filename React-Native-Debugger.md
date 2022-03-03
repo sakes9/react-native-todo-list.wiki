@@ -5,7 +5,13 @@ https://github.com/jhen0409/react-native-debugger
 
 ### インストール
 
-1. Homebrewのバージョンを確認する
+1. Homebrewをインストール
+```
+$ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"
+```
+<br />
+
+2. Homebrewのバージョンを確認する
 ```
 $ brew -v
 Homebrew 3.3.10
@@ -14,7 +20,7 @@ Homebrew/homebrew-cask (git revision dd2bc9a030; last commit 2022-01-13)
 ```
 <br />
 
-2. React Native Debuggerをインストールする  
+3. React Native Debuggerをインストールする  
 &nbsp;  
 Homebrewのバージョンによってインストールコマンドが異なるため、  
 自身のバージョンによってコマンドを選択して実行する。  
@@ -30,7 +36,7 @@ $ brew install --cask react-native-debugger
 ```
 <br />
 
-3. React Native Debugger.app が自動で `/applications/`に置かれる
+4. React Native Debugger.app が自動で `/applications/`に置かれる
 
 # React Native Debugger 設定
 ### デバッガー起動時の初期設定ポートを変更
