@@ -30,7 +30,7 @@ Homebrewバージョン < Homebrew 2.6.0 の場合
 $ brew update && brew install --cask react-native-debugger
 ```
 
-Homebrewバージョン　>= Homebrew 2.6.0 の場合
+　　 Homebrewバージョン　>= Homebrew 2.6.0 の場合
 ```
 $ brew install --cask react-native-debugger
 ```
